@@ -17,7 +17,7 @@
     { "symbol": "MC",   "yahoo": "MC.PA",   "qty": 1.0,           "name": "LVMH" },
     { "symbol": "TM",   "yahoo": "TM",      "qty": 3.0,           "name": "Toyota (ADR)" },
     { "symbol": "NFLX", "yahoo": "NFLX",    "qty": 5.80741023,    "name": "Netflix" },
-    { "symbol": "VUAA", "yahoo": "VUAA.DE", "qty": 21.350129432,   "name": "Vanguard S&P 500 (Acc)" },
+    { "symbol": "VUAA", "yahoo": "VUAA.DE", "qty": 27.511006912,   "name": "Vanguard S&P 500 (Acc)" },
     { "symbol": "GOOGL", "yahoo": "GOOGL",   "qty": 0.031541725,   "name": "Alphabet" },
     { "symbol": "NVDA", "yahoo": "NVDA",    "qty": 6.225013452,   "name": "NVIDIA" }
   ],
@@ -50,8 +50,8 @@
     }
   ],
   "cash": {
-    "mmf_eur": 5049.23,
-    "note": "MMF EUR 3811.38 + MMF USD 3.68 ($→€ по 0.90134) + cash EUR 1234.52 + cash USD 0.01, по выписке 11/11/2026"
+    "mmf_eur": 3453.65,
+    "note": "MMF EUR 3420.40 + MMF USD 3.69 + cash EUR 29.84 + cash USD 0.01, Lightyear API 07/12/2026"
   },
   "flows_comment": "Deposits (+) and withdrawals (-) in EUR from Lightyear statements; used for the VUAA benchmark.",
   "flows": [
@@ -75,6 +75,12 @@
     { "date": "2026-10-29", "eur": -50 },
     { "date": "2026-10-31", "eur": -100 },
     { "date": "2026-10-31", "eur": -100 },
-    { "date": "2026-11-10", "eur": 1000 }
+    { "date": "2026-11-10", "eur": 1000 },
+    { "date": "2026-11-20", "eur": -300 },
+    { "date": "2026-11-22", "eur": -100 },
+    { "date": "2026-11-23", "eur": -100 },
+    { "date": "2026-11-26", "eur": -100 },
+    { "date": "2026-11-28", "eur": -200 },
+    { "date": "2026-11-29", "eur": -40 }
   ]
 }
