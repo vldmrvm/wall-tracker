@@ -1,6 +1,6 @@
 {
   "ticker": "VUAA.DE",
-  "updated_utc": "2026-12-04T15:53:54Z",
+  "updated_utc": "2026-12-07T08:47:55Z",
   "series": [
     {
       "date": "2026-07-09",
@@ -388,47 +388,51 @@
     },
     {
       "date": "2026-11-20",
-      "total_eur": 23046.07
+      "total_eur": 22746.07
     },
     {
       "date": "2026-11-23",
-      "total_eur": 23843.19
+      "total_eur": 23332.81
     },
     {
       "date": "2026-11-24",
-      "total_eur": 23417.32
+      "total_eur": 22916.06
     },
     {
       "date": "2026-11-25",
-      "total_eur": 22898.86
+      "total_eur": 22408.7
     },
     {
       "date": "2026-11-26",
-      "total_eur": 23637.66
+      "total_eur": 23031.68
     },
     {
       "date": "2026-11-27",
-      "total_eur": 23882.07
+      "total_eur": 23269.83
     },
     {
       "date": "2026-11-30",
-      "total_eur": 24198.7
+      "total_eur": 23338.34
     },
     {
       "date": "2026-12-01",
-      "total_eur": 24426.44
+      "total_eur": 23557.99
     },
     {
       "date": "2026-12-02",
-      "total_eur": 24486.62
+      "total_eur": 23616.02
     },
     {
       "date": "2026-12-03",
-      "total_eur": 24555.13
+      "total_eur": 23682.1
     },
     {
       "date": "2026-12-04",
-      "total_eur": 24230.17
+      "total_eur": 23388.34
+    },
+    {
+      "date": "2026-12-07",
+      "total_eur": 23257.08
     }
   ]
 }
