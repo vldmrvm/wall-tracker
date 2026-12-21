@@ -1,117 +1,117 @@
 {
-  "updated_utc": "2026-12-21T06:53:48Z",
+  "updated_utc": "2026-12-21T15:00:12Z",
   "fx": {
-    "EURUSD": 1.0686,
-    "GBPEUR": 1.1956
+    "EURUSD": 1.07193,
+    "GBPEUR": 1.1939
   },
   "positions": [
     {
       "symbol": "BNP",
       "name": "BNP Paribas",
       "qty": 31.0,
-      "price_eur": 92.29,
-      "value_eur": 2860.99,
+      "price_eur": 92.76,
+      "value_eur": 2875.56,
       "stale": false,
-      "day_pct": 1.51
+      "day_pct": 0.51
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
       "qty": 4.138681192,
-      "price_eur": 423.12,
-      "value_eur": 1751.17,
+      "price_eur": 430.85,
+      "value_eur": 1783.15,
       "stale": false,
-      "day_pct": 2.95
+      "day_pct": 2.14
     },
     {
       "symbol": "VWCE",
       "name": "Vanguard FTSE All-World",
       "qty": 17.944709933,
-      "price_eur": 166.46,
-      "value_eur": 2987.08,
+      "price_eur": 169.62,
+      "value_eur": 3043.78,
       "stale": false,
-      "day_pct": 2.96
+      "day_pct": 1.9
     },
     {
       "symbol": "KLAR",
       "name": "Klarna Group",
       "qty": 111.0,
-      "price_eur": 14.4,
-      "value_eur": 1598.62,
+      "price_eur": 14.27,
+      "value_eur": 1583.83,
       "stale": false,
-      "day_pct": 1.99
+      "day_pct": -0.62
     },
     {
       "symbol": "PUB",
       "name": "Publicis Groupe",
       "qty": 12.0,
-      "price_eur": 101.7,
-      "value_eur": 1220.4,
+      "price_eur": 103.55,
+      "value_eur": 1242.6,
       "stale": false,
-      "day_pct": 0.35
+      "day_pct": 1.82
     },
     {
       "symbol": "AZN",
       "name": "AstraZeneca",
       "qty": 6.0,
-      "price_eur": 163.22,
-      "value_eur": 979.34,
+      "price_eur": 161.2,
+      "value_eur": 967.2,
       "stale": false,
-      "day_pct": -0.44
+      "day_pct": -1.1
     },
     {
       "symbol": "MC",
       "name": "LVMH",
       "qty": 1.0,
-      "price_eur": 368.05,
-      "value_eur": 368.05,
+      "price_eur": 370.45,
+      "value_eur": 370.45,
       "stale": false,
-      "day_pct": 1.41
+      "day_pct": 0.65
     },
     {
       "symbol": "TM",
       "name": "Toyota (ADR)",
       "qty": 3.0,
-      "price_eur": 193.01,
-      "value_eur": 579.03,
+      "price_eur": 199.68,
+      "value_eur": 599.03,
       "stale": false,
-      "day_pct": 1.92
+      "day_pct": 3.78
     },
     {
       "symbol": "NFLX",
       "name": "Netflix",
       "qty": 5.80741023,
-      "price_eur": 57.58,
-      "value_eur": 334.39,
+      "price_eur": 58.68,
+      "value_eur": 340.78,
       "stale": false,
-      "day_pct": 1.74
+      "day_pct": 2.23
     },
     {
       "symbol": "VUAA",
       "name": "Vanguard S&P 500 (Acc)",
       "qty": 30.650771041,
-      "price_eur": 129.63,
-      "value_eur": 3973.26,
+      "price_eur": 132.72,
+      "value_eur": 4067.97,
       "stale": false,
-      "day_pct": 3.44
+      "day_pct": 2.38
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet",
       "qty": 0.031541725,
-      "price_eur": 264.35,
-      "value_eur": 8.34,
+      "price_eur": 273.81,
+      "value_eur": 8.64,
       "stale": false,
-      "day_pct": 0.92
+      "day_pct": 3.9
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
       "qty": 6.225013452,
-      "price_eur": 132.15,
-      "value_eur": 822.66,
+      "price_eur": 131.67,
+      "value_eur": 819.67,
       "stale": false,
-      "day_pct": 2.5
+      "day_pct": -0.05
     }
   ],
   "bonds": [
@@ -125,6 +125,6 @@
     }
   ],
   "cash_eur": 4064.29,
-  "total_eur": 24361.3,
+  "total_eur": 24580.65,
   "stale_symbols": []
 }
