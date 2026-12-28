@@ -50,8 +50,8 @@
     }
   ],
   "cash": {
-    "mmf_eur": 4064.29,
-    "note": "MMF EUR 3220.40 + MMF USD 3.69 + cash EUR 829.84 + cash USD 11.32, Lightyear API 21/12/2026"
+    "mmf_eur": 2765.52,
+    "note": "MMF EUR 2520.40 + MMF USD 3.69 + cash EUR 229.84 + cash USD 12.65, Lightyear API 28/12/2026"
   },
   "flows_comment": "Deposits (+) and withdrawals (-) in EUR from Lightyear statements; used for the VUAA benchmark.",
   "flows": [
@@ -82,6 +82,7 @@
     { "date": "2026-11-26", "eur": -100 },
     { "date": "2026-11-28", "eur": -200 },
     { "date": "2026-11-29", "eur": -40 },
-    { "date": "2026-12-10", "eur": 1000 }
+    { "date": "2026-12-10", "eur": 1000 },
+    { "date": "2026-12-23", "eur": -1300 }
   ]
 }
