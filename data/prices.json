@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-31T21:21:09Z",
+  "updated_utc": "2027-01-01T14:52:59Z",
   "fx": {
-    "EURUSD": 1.0543,
-    "GBPEUR": 1.2014
+    "EURUSD": 1.05519,
+    "GBPEUR": 1.2021
   },
   "positions": [
     {
@@ -18,8 +18,8 @@
       "symbol": "MSFT",
       "name": "Microsoft",
       "qty": 4.138681192,
-      "price_eur": 433.76,
-      "value_eur": 1795.19,
+      "price_eur": 433.39,
+      "value_eur": 1793.67,
       "stale": false,
       "day_pct": -1.05
     },
@@ -36,8 +36,8 @@
       "symbol": "KLAR",
       "name": "Klarna Group",
       "qty": 111.0,
-      "price_eur": 13.66,
-      "value_eur": 1516.08,
+      "price_eur": 13.65,
+      "value_eur": 1514.8,
       "stale": false,
       "day_pct": 0.21
     },
@@ -54,8 +54,8 @@
       "symbol": "AZN",
       "name": "AstraZeneca",
       "qty": 6.0,
-      "price_eur": 166.68,
-      "value_eur": 1000.09,
+      "price_eur": 166.78,
+      "value_eur": 1000.68,
       "stale": false,
       "day_pct": 0.14
     },
@@ -72,8 +72,8 @@
       "symbol": "TM",
       "name": "Toyota (ADR)",
       "qty": 3.0,
-      "price_eur": 210.79,
-      "value_eur": 632.36,
+      "price_eur": 210.61,
+      "value_eur": 631.82,
       "stale": false,
       "day_pct": -0.09
     },
@@ -81,8 +81,8 @@
       "symbol": "NFLX",
       "name": "Netflix",
       "qty": 5.80741023,
-      "price_eur": 59.13,
-      "value_eur": 343.39,
+      "price_eur": 59.08,
+      "value_eur": 343.1,
       "stale": false,
       "day_pct": 0.1
     },
@@ -99,7 +99,7 @@
       "symbol": "GOOGL",
       "name": "Alphabet",
       "qty": 0.031541725,
-      "price_eur": 266.77,
+      "price_eur": 266.54,
       "value_eur": 8.41,
       "stale": false,
       "day_pct": -0.28
@@ -108,8 +108,8 @@
       "symbol": "NVDA",
       "name": "NVIDIA",
       "qty": 6.225013452,
-      "price_eur": 127.91,
-      "value_eur": 796.21,
+      "price_eur": 127.8,
+      "value_eur": 795.54,
       "stale": false,
       "day_pct": -1.33
     }
@@ -117,14 +117,14 @@
   "bonds": [
     {
       "name": "LHV Group 6% суборд 2034",
-      "value_eur": 2015.12
+      "value_eur": 2015.45
     },
     {
       "name": "Eesti Energia 5%",
-      "value_eur": 802.96
+      "value_eur": 803.07
     }
   ],
   "cash_eur": 2765.52,
-  "total_eur": 23565.07,
+  "total_eur": 23561.8,
   "stale_symbols": []
 }
